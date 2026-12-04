@@ -3,12 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Rutas de Naturaleza</title>
-    <meta
-      name="description"
-      content="Rutas para caminar y desconectarte de la ciudad."
-    />
     <link rel="stylesheet" href="estilos.css" />
+
     <!-- Google Analytics -->
     <script
       async
@@ -23,24 +21,29 @@
       gtag("config", "G-6NTZVQW6PX");
     </script>
   </head>
+
   <body>
     <header>
       <h1>Rutas de Naturaleza</h1>
-      <p>
-        Elige una ruta, prepara tu mochila y sal a caminar este fin de semana.
-      </p>
+      <p>Descubre nuevos lugares y disfruta de la naturaleza.</p>
     </header>
+
     <main>
-      <img
-        src="img/portada.webp"
-        alt="Paisaje de montaña"
-        width="1200"
-        height="800"
-        fetchpriority="high"
-      />
+      <!-- Imagen principal -->
+      <section class="portada">
+        <img
+          src="img/portada.webp"
+          alt="Paisaje natural"
+          width="1200"
+          height="800"
+          fetchpriority="high"
+        />
+      </section>
 
       <h2>Rutas recomendadas</h2>
-      <div class="rutas">
+
+      <!-- Rutas -->
+      <section class="rutas">
         <article>
           <img
             src="img/ruta1.webp"
@@ -51,6 +54,7 @@
           />
           <h3>Ruta 1 · Nivel fácil</h3>
         </article>
+
         <article>
           <img
             src="img/ruta2.webp"
@@ -61,6 +65,7 @@
           />
           <h3>Ruta 2 · Nivel medio</h3>
         </article>
+
         <article>
           <img
             src="img/ruta3.webp"
@@ -71,19 +76,58 @@
           />
           <h3>Ruta 3 · Nivel difícil</h3>
         </article>
-      </div>
 
-      <h2>Preguntas frecuentes</h2>
-      <details>
-        <summary>¿Qué debo llevar?</summary>
-        <p>Agua, protector solar, una casaca y zapatillas cómodas.</p>
-      </details>
+        <article>
+          <img
+            src="img/ruta4.webp"
+            alt="Foto de la ruta 4"
+            width="600"
+            height="400"
+            loading="lazy"
+          />
+          <h3>Ruta 4 · Nivel medio</h3>
+        </article>
+      </section>
+
+      <!-- Preguntas frecuentes -->
+      <section class="faq">
+        <h2>Preguntas frecuentes</h2>
+
+        <details>
+          <summary>¿Qué debo llevar?</summary>
+          <p>Agua, ropa cómoda, protector solar y calzado adecuado.</p>
+        </details>
+
+        <details>
+          <summary>¿Cuál es la mejor hora para salir?</summary>
+          <p>Se recomienda salir durante las primeras horas de la mañana.</p>
+        </details>
+
+        <details>
+          <summary>¿Necesito experiencia previa?</summary>
+          <p>Depende del nivel de dificultad de cada ruta.</p>
+        </details>
+      </section>
+
+      <!-- Enlace externo -->
+      <section>
+        <h2>Explora más rutas</h2>
+
+        <p>
+          Consulta otros lugares en
+          <a
+            href="https://www.openstreetmap.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            OpenStreetMap </a
+          >.
+        </p>
+      </section>
     </main>
+
     <footer>
-      <a href="https://www.openstreetmap.org" target="_blank">
-        Planifica tu ruta en OpenStreetMap
-      </a>
-      <p>TECSUP - Diseño y Desarrollo de Software</p>
+      <p>Laboratorio 16 - Rendimiento Web y Analítica</p>
     </footer>
   </body>
 </html>
